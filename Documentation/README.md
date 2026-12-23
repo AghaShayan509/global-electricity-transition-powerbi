@@ -1,0 +1,21 @@
+# Aurelia Energy — Global Electricity Atlas
+A four-page native Power BI project using real public electricity data, not proprietary or fabricated numbers. A restrained charcoal/brass design inspired by luxury dashboard references. This is electricity-sector analysis, not a total-primary-energy or total-GHG inventory.
+
+## Open on Windows
+Extract the entire folder, then open AureliaEnergy.pbip in current Power BI Desktop. Refresh to load embedded compressed CSV snapshots. No external file path, service login, API key, Python runtime, or third-party visual is necessary for refresh. Native Azure Maps may require your organisation's map visual setting and internet access; the country table is the alternative. Use Ctrl+click in Desktop edit mode to navigate pages. Save As PBIX and publish if desired. A Power BI Desktop render/refresh needs Windows verification.
+
+## Pages
+Atlas: Generation, change, renewables, carbon intensity, coverage, geographic distribution and country ranking. Transition: annual fossil/renewable/nuclear, wind & solar, intensity. Countries: ten generation leaders, interactive map and detailed scorecard. Model: separate native-rendered explanation of the real relationships.
+
+## Data sources and attribution
+Downloaded 23 December 2026 from the archived [Our World in Data Energy data](https://github.com/owid/energy-data/) ([direct CSV](https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv), [codebook](https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-codebook.csv)). An [OWID mirror on Kaggle](https://www.kaggle.com/datasets/mvr150645/data-on-energy-by-our-world-in-data) exists; this project uses the verified upstream repository rather than claiming the mirror was downloaded. OWID original content is CC BY 4.0. Upstream electricity data: [Ember Yearly Electricity Data](https://ember-energy.org/data/yearly-electricity-data/) (CC BY 4.0, [license](https://ember-energy.org/data/electricity-data-explorer/)) and Energy Institute Statistical Review of World Energy (2025), whose [user guide](https://www.energyinst.org/__data/assets/pdf_file/0005/1848245/2609-SR-USER-GUIDE31c.pdf) permits copying data into original work and charts with citation. Column-specific provenance and units are in source-codebook.csv. Data is adapted by selecting columns and country-years. Retain all attributions; underlying data rights are not transferred by any code license.
+
+## Model / validation
+Country annual: one row per ISO alpha-3 country × year. World annual: one row per year with the publisher's World aggregate. Relationships: Country 1→* Country annual; Year 1→* Country annual and World annual. Snapshot is disconnected so historical line charts retain 2000–2025. All snapshot measures choose one year, default 2024 if no or multiple selected. Country filter selects a national or selected-country aggregate. Without it totals use published World. Renewable share = renewable TWh / total electricity TWh. Selected-country intensity is generation-weighted among reporting country-year rows. Missing values remain blank; missing values are not interpreted as zero. Year 2025 national coverage is substantially lower than 2024; World figures and national coverage are distinct. Country totals are not asserted to add to World. Audit.json contains independent source-derived KPIs, row counts, nulls and SHA256.
+
+All actual data and transformations are traceable in these files. Native visuals are PBIR with DAX measures, not a website or flattened report image. Decorative backgrounds, KPI graphics and the schema diagram use SVG in native Cards. The preview PNG is an independently drawn design preview, not a Power BI-rendered screenshot. 
+
+## Native mobile report layout
+Each report page contains independent native per-visual mobile.json placement using Microsoft's public visualContainerMobileState 2.4.0 schema. Phone layout is 320 pt wide and vertically scrollable. In Power BI Desktop select View → Mobile layout to review. Charts, KPI measures, slicers, and the same underlying data are reused; mobile preview is an intended layout, not a rendered screenshot.
+
+Map outline in design previews only: Natural Earth public domain, https://www.naturalearthdata.com/about/terms-of-use/. Native Azure Maps uses its own tiles when enabled.
