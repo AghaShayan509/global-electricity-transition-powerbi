@@ -1,0 +1,85 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU10",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "GoldEnergyV2.json",
+      "reportVersionAtImport": {
+        "visual": "2.9.0",
+        "report": "3.3.0",
+        "page": "2.1.0"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU10",
+          "path": "BaseThemes/Fluent2-CY26SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "GoldEnergyV2.json",
+          "path": "GoldEnergyV2.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "EnergyPremiumFrame1.png",
+          "path": "EnergyPremiumFrame1.png",
+          "type": "Image"
+        },
+        {
+          "name": "EnergyPremiumFrame2.png",
+          "path": "EnergyPremiumFrame2.png",
+          "type": "Image"
+        },
+        {
+          "name": "EnergyPremiumFrame3.png",
+          "path": "EnergyPremiumFrame3.png",
+          "type": "Image"
+        },
+        {
+          "name": "EnergyPremiumFrame4.png",
+          "path": "EnergyPremiumFrame4.png",
+          "type": "Image"
+        },
+        {
+          "name": "EnergyPremiumFrame5.png",
+          "path": "EnergyPremiumFrame5.png",
+          "type": "Image"
+        },
+        {
+          "name": "EnergyCalligraphySignature.png",
+          "path": "EnergyCalligraphySignature.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

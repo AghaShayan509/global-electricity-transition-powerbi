@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Global Electricity & Energy"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4c779b10-ed4c-45fd-9529-9ee7b5bc6d00"
+  }
+}

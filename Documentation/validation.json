@@ -7,8 +7,8 @@
       "severity": "warning",
       "items": [
         {
-          "message": "JSON Schema \"https://developer.microsoft.com/json-schemas/fabric/pbip/pbipProperties/1.0.0/schema.json\" could not be fetched; schema validation skipped for: AureliaEnergy.pbip",
-          "file": "AureliaEnergy.pbip"
+          "message": "JSON Schema \"https://developer.microsoft.com/json-schemas/fabric/pbip/pbipProperties/1.0.0/schema.json\" could not be fetched; schema validation skipped for: GlobalElectricityEnergy.pbip",
+          "file": "GlobalElectricityEnergy.pbip"
         }
       ]
     }

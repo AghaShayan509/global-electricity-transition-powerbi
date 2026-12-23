@@ -58,12 +58,25 @@
     "Other renewable TWh": 662
   },
   "native_mobile_visuals_by_page": {
-    "Atlas": 8,
-    "Transition": 6,
-    "Countries": 6,
-    "Data model": 4
+    "Atlas": 14,
+    "Transition": 8,
+    "Countries": 9,
+    "Data model": 6,
+    "Country detail": 9
   },
-  "native_visuals": 44,
+  "native_visuals": 73,
   "embedded_csv_roundtrip_verified": true,
-  "all_visual_field_bindings_verified": true
+  "all_visual_field_bindings_verified": true,
+  "desktop_frame_data_free": true,
+  "radial_tick_count": 120,
+  "metric_selector": "Disconnected trend metric switches PWh or grid gCO₂/kWh",
+  "drillthrough_field": "Country[Country]",
+  "registered_frames": 5,
+  "portrait_specialty_cards": 2,
+  "country_year_key_unique": true,
+  "fact_foreign_keys_complete": true,
+  "mobile_placement_no_overlap": true,
+  "dax_references_and_delimiters_checked_not_runtime_engine": true,
+  "source_hash_reverified": true,
+  "registered_logo": true
 }

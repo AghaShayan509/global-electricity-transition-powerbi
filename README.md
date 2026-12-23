@@ -1,48 +1,51 @@
-# Aurelia Energy | Global Electricity Atlas
-**Power BI • real public energy data • desktop and phone layouts**
+# Global Electricity & Energy
 
-![Aurelia desktop design preview](Assets/01-atlas-desktop-preview.png)
+**Power BI • source-backed global power analysis • desktop and phone layouts**
 
-*Design preview generated from actual source data; not a Power BI-rendered screenshot.*
+![Premium Atlas design preview](Assets/01-atlas-desktop-preview.png)
 
-## Purpose
-Explore how the world's electricity system changes through time, compare national generation and renewable shares, and assess grid carbon intensity. The charcoal-and-brass interface combines native charts, interactive filters, maps and DAX-driven callouts.
+*Source-backed design preview, not a Power BI-rendered screenshot. Data and native report are included.*
 
-| 2024 world snapshot | Value |
+## Business questions
+How much electricity is generated, where does it come from, and how is the energy mix changing? Compare national producers and examine renewable shares, grid intensity and annual movements.
+
+### 2024 world snapshot
+| Metric | Value |
 |---|---:|
-| Electricity generation | 30,930.23 TWh |
+| Generation | 30,930.23 TWh |
 | Renewable generation | 9,877.61 TWh |
 | Renewable share | 31.94% |
-| Carbon intensity | 471.08 gCO₂/kWh |
-| National reporting coverage | 196 geographies |
+| Grid intensity | 471.08 gCO₂/kWh |
+| Reporting national geographies | 196 |
 
-## Report pages
-- **Atlas:** annual metrics, generation mix, map and country leaders
-- **Transition:** 2000–2025 electricity, wind, solar and intensity trends
-- **Countries:** leaders, geographic analysis and national scorecard
-- **Data model:** transparent source lineage, keys and relationships
+## Report
+- **Atlas:** DAX radial gauge with 120 tick marks, live callouts, metric switch, Azure Maps and ranked country leaders.
+- **Transition:** native line charts with fuel mix, wind/solar and grid intensity trends.
+- **Countries:** native country ranking, clickable map and country comparison table.
+- **Data model:** source lineage and dimensional relationships.
+- **Country detail:** hidden drillthrough page, reached from a selected country in a map or table.
 
 ![Transition design preview](Assets/02-transition-desktop-preview.png)
 ![Country intelligence design preview](Assets/03-countries-desktop-preview.png)
 
-![Data model report page design preview](Assets/04-model-desktop-preview.png)
+![Country detail design preview](Assets/05-country-detail-desktop-preview.png)
 
-## Data model
+## Semantic model
 ![Dimensional model](Assets/model-diagram.png)
 
-The semantic model contains a country dimension, time dimension, separate country-year and published world-year facts, and a disconnected snapshot-year selector. Reported blank values remain blank.
+[Data model page preview](Assets/04-model-desktop-preview.png)
 
-## Mobile layout
-Native phone layouts on all report pages use the same visuals and DAX data model with mobile-specific positions; review in Power BI Desktop's Mobile layout.
+Country-year and published world-year facts; single-direction relationships from Country and Year. Snapshot year and Trend metric are disconnected selectors. Blank source observations remain blank.
 
-![Mobile design preview](Assets/05-atlas-mobile-preview.png)
+## Mobile
+![Atlas mobile design preview](Assets/06-atlas-mobile-preview.png)
 
-## Open the project
-Extract or clone the full project. Open `AureliaEnergy.pbip` in current Power BI Desktop and refresh. The selected data snapshot is portable and embedded in Power Query, requiring no data connection credentials. Azure Maps may be controlled by your tenant's settings. Desktop refresh/render has not been tested on this Linux build environment.
+Additional phone previews: [Transition](Assets/07-transition-mobile-preview.png) · [Countries](Assets/08-countries-mobile-preview.png) · [Data model](Assets/09-model-mobile-preview.png) · [Country detail](Assets/10-detail-mobile-preview.png).
 
-**Validation:** Power BI report-authoring CLI reported 0 errors and 1 unreachable-schema warning; see [validation results](Documentation/validation.json). [Data-quality audit](Documentation/audit.json).
+Five native report pages contain phone-specific placements. Same semantic model, slicers, charts, SVG measures, and country drillthrough page.
 
-## Sources
-Our World in Data's [legacy Energy dataset](https://github.com/owid/energy-data), obtained directly from the upstream publisher on 23 December 2026. Data uses [Ember Yearly Electricity Data](https://ember-energy.org/data/yearly-electricity-data/) (CC BY 4.0) and Energy Institute Statistical Review of World Energy (2025). Country and year observations, coverage, provenance, source dictionary and independent audit are provided in [Documentation](Documentation/README.md).
+## Open
+Extract or clone the full project. Open the `.pbip` project in current Power BI Desktop, then Refresh. Embedded compressed CSV snapshot requires no external credentials. Azure Maps may be controlled by tenant settings and requires internet. Use View → Mobile layout to review phone pages. This Linux build was schema-checked; actual Desktop rendering and runtime interactivity remain to be verified on Windows before publishing.
 
-The design preview geographically uses public-domain Natural Earth boundaries. Raw datasets and derived data retain their source attribution. No private employer data or personal data is included.
+## Data and validation
+The source is [Our World in Data's legacy energy dataset](https://github.com/owid/energy-data/), retrieved from the publisher on 23 December 2026; Ember and Energy Institute electricity sources are credited. Default report snapshot 2024; 2025 national reporting coverage is incomplete. See [source codebook and reproducibility notes](Documentation/README.md), embedded snapshot audit and report validation for details. Natural Earth geographic boundaries are used in the design preview only.
