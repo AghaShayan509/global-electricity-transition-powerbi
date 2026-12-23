@@ -1,6 +1,26 @@
 # Global Electricity & Energy
 
+[![Watch the 60-second Power BI walkthrough](Assets/Energy-Atlas-Live-2019.png)](https://raw.githubusercontent.com/AghaShayan509/global-electricity-transition-powerbi/main/Assets/Global-Electricity-Energy-Live-Walkthrough.mp4)
+
+**[Watch / download the 60-second MP4](https://raw.githubusercontent.com/AghaShayan509/global-electricity-transition-powerbi/main/Assets/Global-Electricity-Energy-Live-Walkthrough.mp4)** · Full HD · English narration
+
+*Recorded walkthrough assembled from genuine live Power BI Service report captures. It demonstrates the same-year world-to-selected-country filter change, energy transition, country comparison and dimensional model.*
+
 **Power BI • source-backed global power analysis • desktop and phone layouts**
+
+## Live Power BI report previews
+
+![Live Atlas — world, 2019](Assets/Energy-Atlas-Live-2019.png)
+
+![Live transition report](Assets/Energy-Transition-Live.png)
+
+![Live country intelligence report](Assets/Energy-Country-Intelligence-Live.png)
+
+![Live data model report](Assets/Energy-Data-Model-Live.png)
+
+*The four images above are actual Power BI Service export canvases. The Atlas shows the 2019 world state; the transition and country pages are shown with all filters. The data model page shows source lineage and dimensional relationships.*
+
+## Design concept previews
 
 ![Premium Atlas design preview](Assets/01-atlas-desktop-preview.png)
 
@@ -45,7 +65,7 @@ Additional phone previews: [Transition](Assets/07-transition-mobile-preview.png)
 Five native report pages contain phone-specific placements. Same semantic model, slicers, charts, SVG measures, and country drillthrough page.
 
 ## Open
-Extract or clone the full project. Open the `.pbip` project in current Power BI Desktop, then Refresh. Embedded compressed CSV snapshot requires no external credentials. Azure Maps may be controlled by tenant settings and requires internet. Use View → Mobile layout to review phone pages. This Linux build was schema-checked; actual Desktop rendering and runtime interactivity remain to be verified on Windows before publishing.
+Extract or clone the full project. Open the `.pbip` project in current Power BI Desktop, then Refresh. Embedded compressed CSV snapshot requires no external credentials. Azure Maps may be controlled by tenant settings and requires internet. Use View → Mobile layout to review phone pages. The report was opened in Power BI Desktop and published to the Power BI Service; the live export confirms the four visible report pages and Atlas country-filter changes. Phone layout and the hidden country-detail drillthrough are included in the project; they are not demonstrated in the video.
 
 ## Data and validation
 The source is [Our World in Data's legacy energy dataset](https://github.com/owid/energy-data/), retrieved from the publisher on 23 December 2026; Ember and Energy Institute electricity sources are credited. Default report snapshot 2024; 2025 national reporting coverage is incomplete. See [source codebook and reproducibility notes](Documentation/README.md), embedded snapshot audit and report validation for details. Natural Earth geographic boundaries are used in the design preview only.
